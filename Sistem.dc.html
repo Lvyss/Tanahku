@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>TANAHKU sistem desain</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Bricolage+Grotesque:wght@600;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+.hf{font-family:"Bricolage Grotesque","Atkinson Hyperlegible",system-ui,sans-serif}
+.eb{font-size:13px;font-weight:700;letter-spacing:.1em;color:#5A4636;margin:0 0 12px}
+.chip{display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border-radius:12px;border:1.5px solid #CDBF9B;background:#FFFBF0;color:#2A2118;font-size:16px;font-weight:700}
+.chip.on{background:#2E6B3A;border-color:#1F4D2A;color:#fff}
+.chip.err{border-color:#A12E14;border-style:dashed}
+.chip.fo{outline:3px solid #2B6E8E;outline-offset:2px}
+.lv{border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}
+.lv small{display:block;font-size:13px;font-weight:700;letter-spacing:.04em}
+.sw{height:84px;border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;justify-content:flex-end;font-size:13px;line-height:1.3}
+.sw b{font-size:14px}
+</style>
+</helmet>
+
+<div style="width:1120px;height:920px;padding:44px 48px;background:#F4EEDD;color:#2A2118;font-family:'Atkinson Hyperlegible',system-ui,sans-serif;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px">
+
+<!-- KIRI -->
+<div style="display:flex;flex-direction:column;gap:28px">
+  <div>
+    <h1 class="hf" style="margin:0;font-size:36px;font-weight:800;line-height:1.05">Sistem desain TANAHKU</h1>
+    <p style="margin:8px 0 0;font-size:16px;line-height:1.45;color:#4A3A2B;max-width:470px">Kertas catatan penyuluh di atas tanah: krem hangat, tinta cokelat tua, satu hijau daun untuk setiap aksi.</p>
+  </div>
+
+  <div>
+    <p class="eb">WARNA</p>
+    <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px">
+      <div class="sw" style="background:#F4EEDD;border:1.5px solid #D4C7A5"><b>Krem Padi</b>#F4EEDD</div>
+      <div class="sw" style="background:#FFFBF0;border:1.5px solid #D4C7A5"><b>Kertas</b>#FFFBF0</div>
+      <div class="sw" style="background:#D4C7A5"><b>Pasir</b>#D4C7A5</div>
+      <div class="sw" style="background:#5A4636;color:#FFFBF0"><b>Cokelat Tanah</b>#5A4636</div>
+      <div class="sw" style="background:#2A2118;color:#FFFBF0"><b>Tinta</b>#2A2118</div>
+      <div class="sw" style="background:#2E6B3A;color:#fff"><b>Hijau Daun</b>#2E6B3A</div>
+      <div class="sw" style="background:#1F4D2A;color:#fff"><b>Hijau Hutan</b>#1F4D2A</div>
+      <div class="sw" style="background:#E0A526"><b>Kuning Jerami</b>#E0A526</div>
+      <div class="sw" style="background:#2B6E8E;color:#fff"><b>Biru Hujan</b>#2B6E8E</div>
+      <div class="sw" style="background:#A12E14;color:#fff"><b>Bata</b>#A12E14</div>
+    </div>
+    <p style="margin:10px 0 0;font-size:14px;color:#5A4636">Semua pasangan teks dan latar dirancang lolos kontras 4,5:1. Hijau Daun hanya untuk aksi utama.</p>
+  </div>
+
+  <div>
+    <p class="eb">TINGKAT KONDISI · WARNA + KATA + IKON + GARIS</p>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <div class="lv" style="background:#DCEBD3;color:#1F4D2A;border:1.5px solid #1F4D2A"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M8 12.5l2.7 2.7L16 9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="hf">Aman<small>skor 0 sampai 1 · garis tipis penuh</small></span></div>
+      <div class="lv" style="background:#F5E3A0;color:#5C4200;border:2px dashed #5C4200"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 7.5v5.5 M12 16.2v.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="hf">Perlu perhatian<small>skor 2 sampai 4 · garis putus-putus</small></span></div>
+      <div class="lv" style="background:#F2CFC2;color:#7A2410;border:4px double #7A2410"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l9.5 16.5h-19z M12 10v4.5 M12 17.4v.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="hf">Prioritas<small>skor 5 sampai 9 · garis ganda tebal</small></span></div>
+    </div>
+  </div>
+
+  <div>
+    <p class="eb">HURUF</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+      <div><div class="hf" style="font-size:34px;font-weight:800;line-height:1.05">Kartu saran lahan</div><div style="margin-top:6px;font-size:14px;color:#5A4636">Bricolage Grotesque 800 · judul dan angka</div></div>
+      <div><div style="font-size:20px;font-weight:700;line-height:1.25">Tanam searah kontur</div><div style="font-size:16px;line-height:1.4;color:#4A3A2B">Atkinson Hyperlegible, dirancang agar tiap huruf mudah dibedakan.</div></div>
+    </div>
+    <p style="margin:10px 0 0;font-size:14px;color:#5A4636">Layar: 25 / 23 / 18 / 16 / 14 px · Cetak: isi minimal 12 pt, tidak ada teks di bawah 14 px</p>
+  </div>
+</div>
+
+<!-- KANAN -->
+<div style="display:flex;flex-direction:column;gap:28px">
+  <div>
+    <p class="eb">TOMBOL PILIHAN · MINIMAL 48 PX</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+      <span class="chip">Curam</span>
+      <span class="chip on"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="margin-right:6px"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>Curam</span>
+      <span class="chip err">Curam</span>
+      <span class="chip fo">Curam</span>
+    </div>
+    <p style="margin:10px 0 0;font-size:14px;color:#5A4636">Biasa · Terpilih (centang, bukan hanya warna) · Belum diisi (garis putus bata + pesan) · Fokus keyboard</p>
+  </div>
+
+  <div>
+    <p class="eb">TOMBOL AKSI</p>
+    <div style="display:flex;gap:10px;align-items:center">
+      <span style="display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 22px;border-radius:14px;background:#2E6B3A;color:#fff;font-size:17px;font-weight:700">Buat kartu</span>
+      <span style="display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 20px;border-radius:14px;border:1.5px solid #2E6B3A;color:#1F4D2A;font-size:16px;font-weight:700">Ulangi</span>
+      <span style="display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px;font-size:16px;font-weight:700;color:#4A3A2B">Kartu baru</span>
+    </div>
+    <p style="margin:10px 0 0;font-size:14px;color:#5A4636">Utama · Sekunder · Teks. Tombol "Buat kartu" tidak pernah dinonaktifkan diam-diam.</p>
+  </div>
+
+  <div>
+    <p class="eb">KOMPONEN KARTU</p>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <div style="display:grid;grid-template-columns:36px 1fr;gap:12px;padding:14px;border-radius:14px;background:#FFFBF0;border:1px solid #D4C7A5">
+        <div class="hf" style="display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#2A2118;color:#FFFBF0;font-size:18px;font-weight:800">1</div>
+        <div><div style="font-size:18px;font-weight:700;line-height:1.2">Buat rorak (lubang resapan)</div><div style="font-size:16px;color:#4A3A2B;margin-top:2px">Lubang kecil di sela tanaman untuk menyerap air hujan.</div>
+          <div style="display:flex;gap:10px;align-items:center;margin-top:10px"><span style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px 4px 8px;border:1.5px solid #2A2118;border-radius:999px;font-size:14px;font-weight:700"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 C12 3 5 11 5 15 a7 7 0 0 0 14 0 C19 11 12 3 12 3z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"></path></svg>Air</span><span style="font-size:15px;font-weight:700">Rp Rp <span style="font-weight:400;color:#5A4636">· sedang</span></span></div></div>
+      </div>
+      <div style="padding:12px 16px;border-radius:14px;background:#FBF0CC;border:2px dashed #9A7410;transform:rotate(-.4deg)">
+        <div style="font-size:16px;font-weight:700">Bicarakan dengan pemilik lahan</div>
+        <div style="font-size:16px;margin-top:4px">Saluran pembuangan air dan terasering.</div>
+      </div>
+    </div>
+    <p style="margin:10px 0 0;font-size:14px;color:#5A4636">Langkah bernomor · catatan seperti kertas tempel · tautan "Cara mengerjakan"</p>
+  </div>
+
+  <div>
+    <p class="eb">GERAK · SEMUA MATI SAAT PENGGUNA MEMINTA GERAK DIKURANGI</p>
+    <table style="width:100%;border-collapse:collapse;font-size:15px">
+      <tbody>
+        <tr style="border-top:1.5px solid #D4C7A5"><td style="padding:7px 0;font-weight:700;width:46%">Pilih tombol</td><td style="padding:7px 0;color:#4A3A2B">membal kecil 240 ms, centang melebar</td></tr>
+        <tr style="border-top:1.5px solid #D4C7A5"><td style="padding:7px 0;font-weight:700">Isian kosong</td><td style="padding:7px 0;color:#4A3A2B">bergetar sekali 400 ms, bergulir ke sana</td></tr>
+        <tr style="border-top:1.5px solid #D4C7A5"><td style="padding:7px 0;font-weight:700">Pindah layar</td><td style="padding:7px 0;color:#4A3A2B">naik pelan 400 ms</td></tr>
+        <tr style="border-top:1.5px solid #D4C7A5"><td style="padding:7px 0;font-weight:700">Kartu muncul</td><td style="padding:7px 0;color:#4A3A2B">tingkat distempel, 9 segmen skor terisi berurutan, langkah menyusul satu per satu</td></tr>
+        <tr style="border-top:1.5px solid #D4C7A5;border-bottom:1.5px solid #D4C7A5"><td style="padding:7px 0;font-weight:700">Beranda</td><td style="padding:7px 0;color:#4A3A2B">hujan turun dan tunas bergoyang, berulang pelan</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1120,"height":920}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 920,
+      "title": "Prototipe (bisa dimainkan)",
+      "is_interactive": true
+    },
+    {
+      "file": "Sistem.dc.html",
+      "x": 1080,
+      "y": 0,
+      "w": 1120,
+      "h": 920,
+      "title": "Sistem desain"
+    },
+    {
+      "file": "Cetak.dc.html",
+      "x": 2280,
+      "y": 0,
+      "w": 794,
+      "h": 1123,
+      "title": "Tampilan cetak A4",
+      "paper": "a4"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "judul",
+      "x": 0,
+      "y": -260,
+      "w": 240,
+      "maxW": 3074,
+      "text": "TANAHKU",
+      "kind": "title1"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}
